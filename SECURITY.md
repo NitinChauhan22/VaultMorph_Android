@@ -1,6 +1,8 @@
-# Security Policy
+# VaultMorph Security Policy
 
 VaultMorph takes security seriously. We appreciate responsible disclosure of vulnerabilities.
+
+For all security issues, please report **privately** via email. Do **not** open public GitHub issues.
 
 ---
 
@@ -15,40 +17,37 @@ VaultMorph takes security seriously. We appreciate responsible disclosure of vul
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability, please report it responsibly.
+If you discover a security vulnerability, contact:
 
-**Do NOT open a public GitHub issue.**
-
-Instead, contact:
-
-📧 Email: [resecureit@gmail.com](mailto:resecureit@gmail.com)
+📧 Email: [contact@vaultmorph.org](mailto:contact@vaultmorph.org)
 
 Please include:
 
-* Description of the vulnerability
-* Steps to reproduce
-* Potential impact
-* Proof of concept (if available)
+- Description of the vulnerability  
+- Steps to reproduce  
+- Potential impact  
+- Proof of concept (if available)  
+- Platform: Windows / Android  
 
 ---
 
 ## Response Timeline
 
-We aim to respond promptly to all security reports:
+VaultMorph commits to prompt responses:
 
-* Initial acknowledgment: within **48 hours**
-* Status update: within **5 days**
-* Resolution timeline: depends on severity and complexity
+- **Acknowledgment:** within 48 hours  
+- **Status update:** within 5 days  
+- **Resolution / patch timeline:** based on severity  
 
 ---
 
 ## Responsible Disclosure
 
-We request that you:
+Please:
 
-* Do not publicly disclose vulnerabilities before a fix is released
-* Allow reasonable time for remediation
-* Avoid exploiting the vulnerability beyond proof-of-concept
+- Do not publicly disclose vulnerabilities before a fix is released  
+- Allow reasonable time for remediation  
+- Avoid exploiting the vulnerability beyond proof-of-concept  
 
 We will notify you once the issue has been resolved.
 
@@ -56,26 +55,28 @@ We will notify you once the issue has been resolved.
 
 ## Scope
 
-This policy applies to:
+Applies to:
 
-* VaultMorph desktop application
-* Encryption and key management mechanisms
-* Local storage and vault handling
+- VaultMorph desktop application (Windows)  
+- VaultMorph mobile application (Android)  
+- Encryption and key management mechanisms  
+- Local storage and vault handling  
 
 Out of scope:
 
-* Issues caused by compromised user devices
-* Misconfiguration or unsafe user practices
-* Third-party libraries (report to respective maintainers)
+- Compromised user devices  
+- User misconfiguration or unsafe practices  
+- Vulnerabilities in third-party libraries (report to respective maintainers)  
 
 ---
 
 ## Security Commitment
 
-VaultMorph is designed with a strong focus on:
+VaultMorph is built with strong security principles:
 
-* Local-first data security
-* Industry-standard encryption practices
-* Zero telemetry and data collection
+- Local-first data storage (100% offline)  
+- Industry-standard encryption (AES-256-GCM, Argon2id)  
+- Zero telemetry and data collection  
+- Auto-lock and memory cleanup on vault inactivity  
 
-We continuously work to improve the security of the application.
+We continuously work to improve application security and protect user data.
